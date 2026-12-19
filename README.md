@@ -1,3 +1,5 @@
 # Híu tới nè
 
-Bản prototype game HTML (Update 7). Mở file `Hiu-toi-ne-prototype.html` bằng trình duyệt để chơi.
+Bản prototype game HTML (Update 7).
+
+Chơi trực tiếp: https://nguyenminhhieu14092005-bot.github.io/hiu-toi-ne/
