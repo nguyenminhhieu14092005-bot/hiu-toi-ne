@@ -1,0 +1,247 @@
+{
+ "_note": "Lời dẫn video mở đầu. voice = tên giọng trong thư viện ElevenLabs. Thẻ [..] là Audio Tags của Eleven v3, phụ đề sẽ tự bỏ chúng đi.",
+ "model": "eleven_v3",
+ "lines": [
+  {
+   "id": "n1",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "[excited] Ở thị trấn này, ai cũng biết sử dụng AI vào cuộc sống hàng ngày."
+  },
+  {
+   "id": "n2",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "Từ cô bán bánh mì tới chú xe ôm, ai cũng có một trợ lý AI kè kè bên mình. [chuckles]"
+  },
+  {
+   "id": "n3",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "Nhưng nổi tiếng nhất thị trấn... [short pause] là ba nhân vật này!"
+  },
+  {
+   "id": "n4",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "Chị marketer chỉ cần bấm một nút, [excited] AI Agent tự chạy cả chiến dịch. Đơn hàng ting ting mấy trăm triệu!"
+  },
+  {
+   "id": "n5",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "[excited] Anh developer gõ đúng một dòng lệnh, Claude Code vibe code vèo vèo! [sarcastic] Sếp dí thêm việc cho anh làm."
+  },
+  {
+   "id": "n6",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "Còn thầy bói này dùng AI xem tử vi cho đôi vợ chồng sắp cưới. [whispers] Xem chuẩn quá, hai vợ chồng đứng dậy vỗ tay! [laughs]"
+  },
+  {
+   "id": "n7",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "Vậy mà... [short pause] giữa cả thị trấn ấy, chỉ có Minh Hiếu là không biết dùng AI như thế nào. [sighs]"
+  },
+  {
+   "id": "n8",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "[dramatic] Bỗng trời nổi sấm! Hai đấng tối cao, ChatGPT Astra 6 và Claude Fable 5.2, giáng trần!"
+  },
+  {
+   "id": "n9",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "[dramatically] Các ngài phán: muốn dùng được AI, Hiếu phải vượt qua các trauma trong quá khứ."
+  },
+  {
+   "id": "n10",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "[excited] Và bạn! Đúng rồi, chính là bạn đó! Hãy giúp Hiếu vượt qua các thử thách và trở thành AI Vip Pro!"
+  },
+  {
+   "id": "n11",
+   "voice": "Anh Duy – Playful & Confident",
+   "text": "Thôi được rồi... [excited] Bắt đầu thôi nào!"
+  },
+  {
+   "id": "c_mkt",
+   "voice": "Ngan - Authentic and Bubbly",
+   "text": "[excited] Chạy chiến dịch thôi!"
+  },
+  {
+   "id": "c_dev",
+   "voice": "Nhật Phong - Podcast",
+   "text": "Deploy! [laughs] Xong!"
+  },
+  {
+   "id": "c_fortune",
+   "voice": "Tuan Anh - Deep & Narrative",
+   "text": "[deep voice] Lá số này... đẹp lắm nha!"
+  },
+  {
+   "id": "c_crowd",
+   "voice": "HuyenTrang",
+   "text": "[surprised] Ủa?"
+  },
+  {
+   "id": "c_hieu",
+   "voice": "Trieu Duong",
+   "text": "[confused] Ơ... AI dùng sao ta?"
+  },
+  {
+   "id": "c_start",
+   "voice": "Trieu Duong",
+   "text": "[excited] Lên đường!"
+  },
+  {
+   "id": "k1_1",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 1",
+   "text": "[excited] Năm nhất đại học, Hiếu lao vào đủ thứ hoạt động: CLB truyền thông, chạy sự kiện, làm social media."
+  },
+  {
+   "id": "k1_2",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 1",
+   "text": "[impressed] Có AI viết hộ, từ post, caption đến kịch bản video... [fast] đều ra lò nhanh như máy in!"
+  },
+  {
+   "id": "k1_3",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 1",
+   "text": "Rồi một ngày, [short pause] comment toàn là: [sarcastic] \"Đọc như robot vậy?\""
+  },
+  {
+   "id": "k1_4",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 1",
+   "text": "[sad] Không còn ai nhận ra Hiếu trong bài viết của chính Hiếu nữa... [sighs]"
+  },
+  {
+   "id": "k1_5",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 1",
+   "text": "[determined] Nhiệm vụ của bạn: nhặt lại từng cụm chữ thật, gạt văn AI sáo rỗng sang một bên, [excited] rồi viết lại bài đăng bằng giọng của Hiếu!"
+  },
+  {
+   "id": "k2_1",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 2",
+   "text": "[cheerful] Lần đầu đi intern, Hiếu háo hức bước vào công ty và mong sẽ được học hỏi nhiều trong kì thực tập này."
+  },
+  {
+   "id": "k2_2",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 2",
+   "text": "Còn chị sếp thì... [dramatic] không nương tay. [nervous] Mới ngày đầu đi làm, Hiếu bị chê năng lực yếu, chê thiếu chủ động, chê lười học hỏi..."
+  },
+  {
+   "id": "k2_3",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 2",
+   "text": "[urgent] Mười hai giờ trưa, giờ nghỉ vừa tới là Hiếu chạy thẳng vào nhà vệ sinh!"
+  },
+  {
+   "id": "k2_4",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 2",
+   "text": "[sad] Hiếu trốn vào nhà vệ sinh khóc để xả stress..."
+  },
+  {
+   "id": "k2_5",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 2",
+   "text": "[whispers] ...nhưng tuyệt đối không được để chị sếp nghe thấy. [nervous] Chị ấy đang đi tuần quanh toilet."
+  },
+  {
+   "id": "k3_1",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 3",
+   "text": "[excited] Hiếu mê thi giải case từ marketing, business đến start-up: mê khoảnh khắc đứng trên sân khấu pitching chinh phục các vị giám khảo, mê làm slide thật đẹp để khoe với mọi người, [warmly] mê cả những buổi thâu đêm làm bài để mang proposal chỉn chu nhất..."
+  },
+  {
+   "id": "k3_2",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 3",
+   "text": "[warmly] Ở đó Hiếu gặp những người bạn tuyệt vời: cốt iu, hiểu ý nhau, supportive [excited] và cùng nhau giải case bằng mọi sự đam mê và quyết tâm chinh phục các giải thưởng lớn."
+  },
+  {
+   "id": "k3_3",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 3",
+   "text": "Nhưng teammate thì hên xui. Có người rất tuyệt vời... [short pause] [sarcastic] nhưng cũng có người biến mất đúng lúc deadline..."
+  },
+  {
+   "id": "k3_4",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 3",
+   "text": "[curious] Ai là teammate iu, ai là teammate tệ? [excited] Phải lật thẻ mới biết được!"
+  },
+  {
+   "id": "k3_5",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 3",
+   "text": "[determined] Ghép đủ 8 cặp teammate iu trước deadline form team, tránh teammate tệ, [playfully] và hãy để ý: bài sẽ bị tráo sau mỗi khoảng thời gian."
+  },
+  {
+   "id": "k4_1",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 4",
+   "text": "[thoughtful] Sau bao trải nghiệm, Hiếu nhận ra mình mê làm product, làm game và growth marketing."
+  },
+  {
+   "id": "k4_2",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 4",
+   "text": "[cheerful] Hiếu hỏi đồng nghiệp AI đủ thứ để học kỹ năng mới."
+  },
+  {
+   "id": "k4_3",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 4",
+   "text": "Nhưng Hiếu viết prompt dài lê thê, hỏi lan man, dán nguyên file 500 trang... [laughs] nên token cạn nhanh như nước."
+  },
+  {
+   "id": "k4_4",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 4",
+   "text": "[panicked] Đồng nghiệp AI hết token giữa buổi mà Hiếu chưa kịp học gì cả!"
+  },
+  {
+   "id": "k4_5",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video trauma 4",
+   "text": "[determined] Hãy chém sạch những thứ đốt token, giữ lại câu hỏi hay và context gọn, vì đó là thứ giúp Hiếu học!"
+  },
+  {
+   "id": "e_1",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video kết",
+   "text": "[warmly] Vượt qua 4 thử thách, Hiếu ngồi lại nhìn chặng đường đã qua và rút ra bài học cho riêng mình."
+  },
+  {
+   "id": "e_2",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video kết",
+   "text": "[proud] Hiếu trưởng thành hơn sau mỗi trải nghiệm và tự lên kế hoạch cho hành trình phát triển sự nghiệp của Hiếu."
+  },
+  {
+   "id": "e_3",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video kết",
+   "text": "[nostalgic] Hiếu mê game từ nhỏ, chơi game rất nhiều và tò mò làm sao để tạo ra được một con game vạn người mê. [confident] Giờ Hiếu muốn định hướng bản thân vào làm ở công ty game hoặc app, trong vai trò growth marketing và product owner."
+  },
+  {
+   "id": "e_4",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video kết",
+   "text": "[inspired] Và ước mơ lớn hơn của Hiếu là đưa nhiều game Việt Nam vươn ra thế giới hơn nữa, và cùng các tiền bối trong ngành sản xuất ra nhiều game hay đến tay người chơi Việt."
+  },
+  {
+   "id": "e_5",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video kết",
+   "text": "[mysterious] Mười năm sau..."
+  },
+  {
+   "id": "e_6",
+   "voice": "Anh Duy – Playful & Confident",
+   "scene": "video kết",
+   "text": "[excited] Híu đã thành Product Manager, master AI và cùng các nghẹo thủ đưa game Việt vươn tầm thế giới. Từ đó... [dramatically] người trong ngành gọi Hiếu là AI Vip Pro, bá chủ server, vô địch thiên hạ, gánh cả thế giới, [laughs] độc cô cầu bại!"
+  }
+ ]
+}
