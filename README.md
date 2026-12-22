@@ -1,6 +1,6 @@
 # Híu tới nè
 
-Game HTML "Những mảnh ký ức của Minh Hiếu" (Update 14).
+Game HTML "Những mảnh ký ức của Minh Hiếu" (Update 19).
 
 Chơi trực tiếp: https://nguyenminhhieu14092005-bot.github.io/hiu-toi-ne/
 

@@ -15,7 +15,7 @@
   {
    "id": "n3",
    "voice": "Anh Duy – Playful & Confident",
-   "text": "Nhưng nổi tiếng nhất thị trấn... [short pause] là ba nhân vật này!"
+   "text": "Nhưng nổi tiếng nhất thị trấn... [pause] là ba nhân vật này! [pause]"
   },
   {
    "id": "n4",
@@ -40,7 +40,7 @@
   {
    "id": "n8",
    "voice": "Anh Duy – Playful & Confident",
-   "text": "[dramatic] Bỗng trời nổi sấm! Hai đấng tối cao, ChatGPT Astra 6 và Claude Fable 5.2, giáng trần!"
+   "text": "[dramatic] Bỗng trời nổi sấm! Hai đấng tối cao, Chat GPT Astra sáu, và Claude Fable năm chấm hai, giáng trần!"
   },
   {
    "id": "n9",
@@ -175,7 +175,7 @@
    "id": "k3_5",
    "voice": "Anh Duy – Playful & Confident",
    "scene": "video trauma 3",
-   "text": "[determined] Ghép đủ 8 cặp teammate iu trước deadline form team, tránh teammate tệ, [playfully] và hãy để ý: bài sẽ bị tráo sau mỗi khoảng thời gian."
+   "text": "[determined] Ghép đủ tám cặp teammate iu trước deadline form team, tránh teammate tệ, [playfully] và hãy để ý: bài sẽ bị tráo sau mỗi khoảng thời gian."
   },
   {
    "id": "k4_1",
@@ -193,7 +193,7 @@
    "id": "k4_3",
    "voice": "Anh Duy – Playful & Confident",
    "scene": "video trauma 4",
-   "text": "Nhưng Hiếu viết prompt dài lê thê, hỏi lan man, dán nguyên file 500 trang... [laughs] nên token cạn nhanh như nước."
+   "text": "Nhưng Hiếu viết prompt dài lê thê, hỏi lan man, dán nguyên file năm trăm trang... [laughs] nên token cạn nhanh như nước."
   },
   {
    "id": "k4_4",
@@ -211,7 +211,7 @@
    "id": "e_1",
    "voice": "Anh Duy – Playful & Confident",
    "scene": "video kết",
-   "text": "[warmly] Vượt qua 4 thử thách, Hiếu ngồi lại nhìn chặng đường đã qua và rút ra bài học cho riêng mình."
+   "text": "[warmly] Vượt qua bốn thử thách, Hiếu ngồi lại nhìn chặng đường đã qua và rút ra bài học cho riêng mình."
   },
   {
    "id": "e_2",
@@ -241,7 +241,7 @@
    "id": "e_6",
    "voice": "Anh Duy – Playful & Confident",
    "scene": "video kết",
-   "text": "[excited] Híu đã thành Product Manager, master AI và cùng các nghẹo thủ đưa game Việt vươn tầm thế giới. Từ đó... [dramatically] người trong ngành gọi Hiếu là AI Vip Pro, bá chủ server, vô địch thiên hạ, gánh cả thế giới, [laughs] độc cô cầu bại!"
+   "text": "[excited] Hiếu đã thành Product Manager, master AI và cùng các nghẹo thủ đưa game Việt vươn tầm thế giới. Từ đó... [dramatically] người trong ngành gọi Hiếu là AI Vip Pro, bá chủ server, vô địch thiên hạ, gánh cả thế giới, [laughs] độc cô cầu bại!"
   }
  ]
 }

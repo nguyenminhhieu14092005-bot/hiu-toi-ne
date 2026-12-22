@@ -19,6 +19,7 @@ const _char=E.char;E.char=function(kind,x,y,s,mood,opt={},m={}){
     P.chair.children.forEach((c,i)=>{if(i<2)c.material=opt.bench?P.benchMat:P.chairMat;});}
   if(opt.desk&&E.lastDesk){const d=E.lastDesk,ht=o.scale.y*1.02;d.userData.top.position.y=ht;d.userData.legs.forEach(lg=>{lg.scale.y=ht;lg.position.y=ht/2;});E.lastDeskTop=ht;
     d.userData.top.scale.z=1.4;d.position.z=E.lastZ+0.1;if(P.legL){P.legL.rotation.x=-1.1;P.legR.rotation.x=-1.1;}
+    if(P.armL&&opt.sit){const tb=(typeof state!=='undefined'?state.t:0)*9;P.armL.rotation.set(-1.15+Math.sin(tb)*0.05,0,0.1);P.armR.rotation.set(-1.15+Math.sin(tb+1.7)*0.05,0,-0.1);}
     if(!d.userData.panel){const pn=E.box(1,1,0.05,'#8a5a32');d.add(pn);d.userData.panel=pn;}const pn=d.userData.panel;pn.visible=true;pn.scale.set(d.userData.top.scale.x*0.94,ht*0.62,1);pn.position.set(0,ht*0.62,0.66);}
   if(opt.desk==='laptop'&&E.lastDeskTop!=null){const lp=E.take('lap3d',()=>{const g=new E.T.Group();const sil='#c9cde6';
       const base=E.box(0.62,0.04,0.42,sil);g.add(base);const lid=E.box(0.62,0.42,0.03,sil);lid.position.set(0,0.21,0.2);lid.rotation.x=0.18;g.add(lid);

@@ -1,3 +1,4 @@
+window.TOUCH=(typeof matchMedia!=='undefined'&&matchMedia('(pointer: coarse)').matches)||(navigator.maxTouchPoints>0&&!matchMedia('(pointer: fine)').matches);
 // ==================== CONFIG ====================
 const CONFIG = {
   introSceneSec: {value: 5, min: 2, max: 10, step: 0.5},

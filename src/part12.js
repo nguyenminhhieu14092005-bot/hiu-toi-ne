@@ -72,7 +72,7 @@ const MATE_STYLES=[
  {top:'tee',col:'#ffffff',hair:'long',hc:'#ff8ac6',ears:'#ff8ac6',bow:'#ff3d9a',skirt:true,pants:'#ff8ac6',shoe:'#ffffff'},
  {top:'jacket',pat:'plaid',col:'#c8323c',col2:'#2b2b30',hair:'spiky',hc:'#e8e8ee',ears:'#9aa0ad',earIn:'#5a5f6d',shades:'#ff3d3d',pants:'#2b2b30'},
  {top:'tee',col:'#2b7bd6',skin:'#f5d33b',hair:'bald',pants:'#7fbf3f',shoe:'#7fbf3f'},
- {top:'hoodie',col:'#18181f',hair:'long',hc:'#111',phones:'#ff3d6e',mask:'#111118',pants:'#2b2b30',shoe:'#e8e8e8'},
+ {top:'hoodie',col:'#18181f',hair:'swept',hc:'#5a3a24',phones:'#ff3d6e',pants:'#2b2b30',shoe:'#e8e8e8'},
  {top:'blazer',col:'#1f7a55',inner:'#f3efe4',hair:'short',hc:'#3a2a1a',tophat:'#22222a',band:'#ffd23f',glasses:true,chain:true,pants:'#22222a'},
  {top:'hoodie',col:'#c48bff',hair:'pony',hc:'#7a4ad6',beanie:'#4dd4c6',backpack:'#ffd23f',pants:'#3a5a9a',denim:true},
  {top:'tee',col:'#ffd23f',hair:'short',hc:'#1a120c',afro:true,skin:'#b9804f',shades:'#3de0ff',pants:'#4a3b2e'},
@@ -96,7 +96,7 @@ const CROWD=[MATE_STYLES[1],MATE_STYLES[3],MATE_STYLES[5],MATE_STYLES[9],MATE_ST
 TOWNFOLK.forEach((p,i)=>{p.style=CROWD[i%CROWD.length];});
 walker=function(p,t,opt={}){const x=((p.x+p.v*t)%1500+1500)%1500-110,sw=Math.sin(t*6+p.ph)*0.5;const bob=Math.abs(Math.sin(t*6+p.ph))*3;
   drawMate(x,p.y-bob,p.s,{shirt:p.shirt,hair:p.hair,hc:p.hc,style:p.style},opt.mood||'happy',{flip:p.v<0,armL:sw,armR:-sw,walk:true});
-  if(opt.orbs!==false)orb(x+(p.v<0?-34:34)*p.s*2,p.y-150*p.s-14+Math.sin(t*2+p.ph)*5,6+p.s*6,p.oc,opt.dim?0.35:1,t);return x;};
+  if(opt.orbs!==false)orb(x+(p.v<0?-50:50)*p.s*2,p.y-165*p.s-14+Math.sin(t*2+p.ph)*5,6+p.s*6,p.oc,opt.dim?0.35:1,t);return x;};
 // ===== Game 3: 3D portrait cards (each teammate rendered as a Roblox avatar bust) =====
 const PORT=(function(){const E=E3D;let R=null,S=null,cam=null;const cache={};const PW=220,PH=264;
   function init(){const T=E.T;R=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(PW,PH,false);

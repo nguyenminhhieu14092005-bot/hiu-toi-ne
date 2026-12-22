@@ -44,7 +44,7 @@ for(const O of [SFX,SFX2])for(const k of Object.keys(O)){const f=O[k];let last=0
 // ---- voice: own bus, character lines wait for the narration (no talking over each other) ----
 VOX.q=[];
 VOX._start=function(b,vol,keep){const a=AC;const m=mix();if(a.state==='suspended')a.resume();const src=a.createBufferSource();src.buffer=b;const g=a.createGain();g.gain.value=vol;src.connect(g).connect(m?m.voice:a.destination);
-  let when=a.currentTime+0.02;if(keep){const busy=[this.cur,...this.q].filter(h=>h&&!h.ended);if(busy.length)when=Math.max(when,Math.max(...busy.map(h=>h.end))+0.3);}
+  let when=a.currentTime+0.02;if(keep){const busy=[this.cur,...this.q].filter(h=>h&&!h.ended);if(busy.length)when=Math.max(when,Math.max(...busy.map(h=>h.end))+0.5);}
   src.start(when);const h={src,g,start:when,end:when+b.duration,stop(){try{src.stop();}catch(e){}},get ended(){return AC.currentTime>=this.end;},get paused(){return this.ended;}};
   if(keep)this.q.push(h);else this.cur=h;return h;};
 const _stop=VOX.stop.bind(VOX);VOX.stop=function(){for(const h of this.q)h.stop();this.q=[];_stop();};
@@ -61,14 +61,16 @@ const _tick=MUSIC.tick.bind(MUSIC);
 MUSIC.tick=function(){if(!this.on||!AC||!this.gain)return;if(state.muted){this.gain.gain.setTargetAtTime(0,AC.currentTime,0.05);this.next=Math.max(this.next,AC.currentTime);return;}
   if(this.want&&this.want!==this.mood&&this.step%8===0)this.mood=this.want;
   // run the original scheduler, then set our own level (it sets its own duck value first)
-  _tick();const film=state.scene==='intro'||state.scene==='cut';const lvl=VOX.speaking()?0.34:(film?1:0.72)*this.base;this.gain.gain.setTargetAtTime(lvl,AC.currentTime,0.18);};
+  _tick();const film=state.scene==='intro'||state.scene==='cut';const sp=VOX.speaking();const lvl=sp?0.22:(film?1:0.72)*this.base;this.gain.gain.setTargetAtTime(lvl,AC.currentTime,0.18);
+  // effects step back while someone talks in the films, so words never get buried
+  const m=mix();if(m)m.sfx.gain.setTargetAtTime(sp&&film?0.32:0.85,AC.currentTime,0.06);};
 const SM={title:'happy',map:'calm',story:'calm',mg1:'focus',mg2:'tense',mg3:'happy',mg4:'epic',result:'happy',credits:'happy',finale:'epic'};
 function moodNow(){if(state.scene==='intro')return null;if(state.scene==='cut'){const fi=scenes.cut.fi;return ['happy','tense','happy','calm','epic'][fi]||'calm';}return SM[state.scene]||'calm';}
 ['pointerdown','keydown','touchstart'].forEach(ev=>window.addEventListener(ev,()=>{if(audio())MUSIC.start();},{capture:true}));
 const _render=render;render=function(){_render();const w=moodNow();if(w)MUSIC.want=w;MUSIC.tick();};
 
 // ---- intro pacing: narration starts after the transition, character lines after it, short tail ----
-const I=scenes.intro,LEAD=0.35,GAP=0.3,TAIL=0.7;
+const I=scenes.intro,LEAD=0.45,GAP=0.5,TAIL=1.1;
 function chars(s){if(s._chs)return s._chs;const ids=[];for(const c of s.cues||[]){const m=String(c[1]).match(/VOX\.play\('(c_[a-z]+)'/);if(m)ids.push(m[1]);}return s._chs=ids;}
 I.dur=function(i=this.i){const s=FILM[i];let t=LEAD+VOX.dur(s.vo);for(const c of chars(s))t+=GAP+VOX.dur(c);t+=TAIL;return Math.max(t,Math.min(s.min,t+1.0));};
 I.begin=function(){const s=FILM[this.i];s._d=this.dur();this.fired=0;MUSIC.mood=s.music;MUSIC.want=s.music;this._vs=false;VOX.stop();};

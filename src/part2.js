@@ -20,7 +20,7 @@ const FRAGS=[
    story:'Sau bao trải nghiệm, Hiếu nhận ra mình mê làm product, làm game và growth marketing. Hiếu hỏi Claude đủ thứ để học kỹ năng mới. Có điều, đồng nghiệp AI hết token nhanh quá!',
    challenge:'Hãy chém những thứ đốt token, nhưng đừng chém câu hỏi hay và context gọn, vì đó là thứ giúp Hiếu học.',
    how:'Giữ chuột và vuốt qua vật thể để chém. Để lọt thứ tốn token thì đồng nghiệp sẽ mất token. Hiếu học đủ 100% là thắng.',
-   lesson:'Hỏi AI giỏi là hỏi gọn, rõ, đúng thứ mình cần học.'},
+   lesson:'Học cách hỏi AI giúp tiết kiệm ví tiền cho chính mình cũng là làm việc thông minh hơn, AI đưa ra kết quả chính xác hơn 🌹'},
 ];
 
 const SKILLS=[
@@ -53,7 +53,7 @@ scenes.title={
       ctx.save();ctx.beginPath();ctx.rect(-60,-80,120,34);ctx.clip();ctx.fillStyle='rgba(255,255,255,0.35)';ctx.fillText(ch,0,0);ctx.restore();ctx.restore();}lx+=w;});
     // four shards orbit hint
     button('Bắt đầu',530,624,220,62,()=>{SFX.click();go('intro');},{size:26});
-    let cx=640;const hints=['Chuột / chạm để chơi','Enter: tiếp','P: tạm dừng','M: tắt tiếng'];font(14,700);
+    let cx=640;const hints=window.TOUCH?['Chạm để chơi','Xoay ngang điện thoại để xem rõ hơn']:['Chuột / chạm để chơi','Enter: tiếp','P: tạm dừng','M: tắt tiếng'];font(14,700);
     const ws2=hints.map(h=>ctx.measureText(h).width+24+10);let x0=640-ws2.reduce((a,b)=>a+b,0)/2;hints.forEach((h,k)=>{chip(h,x0+ws2[k]/2,296,'#cfd3f5','rgba(10,10,32,0.7)',14);x0+=ws2[k];});
   },
   key(k){if(k==='Enter'||k===' '){SFX.click();go('intro');}}
@@ -230,7 +230,7 @@ scenes.result={
     if(lg){rr(170,380,940,132,20);}else rr(240,380,800,130,20);pnl(3,f.col);
     txt('Bài học Hiếu rút ra',640,414,20,C.gold,'center',800);
     if(lg)wrap(`"${f.lesson}"`,640,446,880,19,1.4,C.text,'center',700);else wrap(`"${f.lesson}"`,640,456,740,24,1.35,C.text,'center',700);
-    {const sk=SKILLS[this.r.i];txt(`Kỹ năng mới: ${sk.name}`,640,540+dy,22,C.ai,'center',800);txt(sk.desc,640,568+dy,17,C.text,'center',600);}
+    {const sk=SKILLS[this.r.i];txtS(`Kỹ năng mới: ${sk.name}`,640,540+dy,22,C.ai,'center',900);txtS(sk.desc,640,568+dy,17,C.text,'center',700);}
     txt(this.r.stat||'',640,372,17,C.grey,'center',600);
     drawHieu(160,690,1,'happy');orb(200,520,10,C.ai,state.frags.filter(Boolean).length/4);
     button('Tiếp tục',540,600+dy,200,56,()=>go('map'),{key:'Enter'});

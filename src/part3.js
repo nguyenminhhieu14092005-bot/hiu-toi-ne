@@ -609,7 +609,7 @@ let _vig=null;function vignette(){if(_vig)return _vig;_vig=document.createElemen
 let acc=0,last=performance.now(),autoRun=true;
 function frame(now){acc+=Math.min(0.25,(now-last)/1000);last=now;if(autoRun){while(acc>=DT){tick();acc-=DT;}}render();requestAnimationFrame(frame);}
 function toLogical(e){const r=cv.getBoundingClientRect();return {x:(e.clientX-r.left)/r.width*W,y:(e.clientY-r.top)/r.height*H};}
-cv.addEventListener('pointerdown',e=>{audio();cv.setPointerCapture(e.pointerId);const p=toLogical(e);mouse.x=p.x;mouse.y=p.y;mouse.down=true;
+cv.addEventListener('pointerdown',e=>{audio();try{cv.setPointerCapture(e.pointerId);}catch(_){}const p=toLogical(e);mouse.x=p.x;mouse.y=p.y;mouse.down=true;
   for(let i=buttons.length-1;i>=0;i--){const b=buttons[i];if(p.x>b.x&&p.x<b.x+b.w&&p.y>b.y&&p.y<b.y+b.h){b.cb();return;}}
   if(state.paused||state.tut)return;const sc=scenes[state.scene];sc.pdown&&sc.pdown(p.x,p.y);});
 cv.addEventListener('pointermove',e=>{const p=toLogical(e);mouse.x=p.x;mouse.y=p.y;if(state.paused||state.tut)return;const sc=scenes[state.scene];sc.pmove&&sc.pmove(p.x,p.y);});
